@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bewerbungsassistent · Sascha Brune</title>
+<link rel="stylesheet" href="../profilseite/fonts.css">
+<link rel="stylesheet" href="../profilseite/profile.css">
+<link rel="stylesheet" href="assistant.css">
+<script src="assistant.js" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="w"><a class="brand" href="../profilseite/"><span class="mark" aria-hidden="true">SB</span>Sascha Brune</a><a class="nav-contact" href="../profilseite/">Zum Bewerbungsprofil ↗</a></div></header>
+<main class="w workspace">
+  <noscript><p>Für die lokale Auswertung muss JavaScript aktiviert sein. Die Bewerbungsblätter finden Sie auch im Profil.</p></noscript>
+  <header class="workspace-head"><h1>Bewerbungsassistent</h1><p>Stellenanzeige einfügen, passende Erfahrungen finden, Eyecatcher auswählen und eine persönliche E-Mail vorbereiten.</p><p class="privacy">Lokal im Browser · kein KI-Dienst, keine Speicherung, kein automatischer Versand.</p></header>
+  <div class="workgrid">
+    <form class="panel" id="job-form">
+      <h2>Stellenanzeige</h2>
+      <label for="company">Unternehmen <span>(optional)</span></label><input id="company" maxlength="160" placeholder="Unternehmen">
+      <label for="role">Stellenbezeichnung</label><input id="role" required maxlength="160" placeholder="z. B. Customer Success Manager">
+      <label for="industry">Branche</label>
+      <select id="industry"><option value="auto">Aus der Anzeige vorschlagen</option><option value="angebot">Software &amp; IT</option><option value="typenschild">Industrie &amp; Mittelstand</option><option value="beipackzettel">Pharma &amp; Gesundheit</option><option value="none">Kein Eyecatcher</option></select>
+      <label for="description">Anzeigentext</label><textarea id="description" rows="10" required maxlength="20000" placeholder="Aufgaben, Anforderungen und ggf. Rahmenbedingungen …"></textarea>
+      <div class="actions"><button class="btn ink" type="submit">Anzeige prüfen</button><button type="reset" class="btn outline">Zurücksetzen</button></div>
+      <p class="hint">Nur Textanalyse über Schlüsselwörter. Kein automatischer Abruf von Stellenanzeigen und keine Bewertung der Einstellungswahrscheinlichkeit.</p>
+    </form>
+    <div class="panel" id="results" aria-labelledby="result-title">
+      <h2 id="result-title">Auswertung</h2>
+      <p id="empty">Füge links oder oben eine Stellenanzeige ein. Hier erscheinen passende Erfahrungen und die Empfehlung für das Bewerbungsblatt.</p>
+      <div id="output" hidden>
+        <p id="result-summary" role="status" aria-live="polite"></p>
+        <div class="recommend"><h3>Empfohlenes Bewerbungsblatt</h3><p id="recommendation"></p><a id="sheet-link" class="btn outline" href="../profilseite/" target="_blank" rel="noopener" hidden>Vorschau öffnen ↗</a> <a id="pdf-link" class="btn ink" href="../pdf/Angebot_Sascha_Brune.pdf" download hidden>PDF herunterladen ↓</a></div>
+        <h3>Passende Erfahrungen</h3><ul id="matches" class="matches"></ul>
+        <p class="hint">Nicht erkannte Anforderungen und Muss-Kriterien (z. B. Abschluss, Berufsjahre, Führungsverantwortung, Gehalt und Arbeitsort) bitte selbst mit den Originalunterlagen abgleichen.</p>
+        <h3>E-Mail-Entwurf</h3><label for="subject">Betreff</label><input id="subject">
+        <label for="draft">Nachricht (frei bearbeitbar)</label><textarea id="draft" rows="11"></textarea>
+        <div class="actions"><button id="copy" class="btn ink" type="button">Betreff und Text kopieren</button></div><p id="copied" role="status" aria-live="polite"></p>
+        <h3>Vor dem Versand</h3>
+        <div class="checks"><label><input type="checkbox"> Firma, Stelle, Anrede und Qualifikationen geprüft</label><label><input type="checkbox"> Original-Lebenslauf und passende Zeugnisse hinzugefügt</label><label><input type="checkbox"> Eyecatcher ausgewählt und Inhalt/QR-Code geprüft</label></div>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

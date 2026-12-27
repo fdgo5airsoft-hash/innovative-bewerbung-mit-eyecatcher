@@ -1,0 +1,40 @@
+name: Windows Desktop Build
+on:
+  push:
+    branches:
+      - desktop-bewerbungsagent-2027
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile native Windows app
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $csc = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+          if (!(Test-Path $csc)) { throw '.NET Framework compiler not available' }
+          $stage = Join-Path $env:RUNNER_TEMP 'Bewerbungsagent-2027'
+          New-Item -ItemType Directory -Path $stage | Out-Null
+          Copy-Item desktop\* $stage -Force
+          $exe = Join-Path $stage 'Bewerbungsagent.exe'
+          $icon = Join-Path $stage 'Bewerbungsagent.ico'
+          $source = Join-Path $stage 'Bewerbungsagent.cs'
+          & $csc /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 "/out:$exe" "/win32icon:$icon" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Xml.dll $source
+          if ($LASTEXITCODE -ne 0) { throw 'Compilation failed' }
+          $p = Start-Process $exe -ArgumentList '--selftest' -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw 'Self-test failed' }
+          $assets = Join-Path $stage 'Assets'
+          New-Item -ItemType Directory -Path $assets | Out-Null
+          Copy-Item pdf $assets -Recurse
+          Copy-Item profilseite $assets -Recurse
+          Compress-Archive -Path "$stage\*" -DestinationPath "Bewerbungsagent-2027-Windows.zip" -Force
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Bewerbungsagent-2027-Windows
+          path: Bewerbungsagent-2027-Windows.zip
+          if-no-files-found: error
