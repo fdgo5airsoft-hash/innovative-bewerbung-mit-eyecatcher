@@ -24,7 +24,7 @@ jobs:
           $exe = Join-Path $stage 'Bewerbungsagent.exe'
           $icon = Join-Path $stage 'Bewerbungsagent.ico'
           $source = Join-Path $stage 'Bewerbungsagent.cs'
-          & $csc /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 "/out:$exe" "/win32icon:$icon" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Xml.dll $source
+          & $csc /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 "/out:$exe" "/win32icon:$icon" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Xml.dll /reference:System.Web.Extensions.dll $source
           if ($LASTEXITCODE -ne 0) { throw 'Compilation failed' }
           $p = Start-Process $exe -ArgumentList '--selftest' -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw 'Self-test failed' }
@@ -32,9 +32,9 @@ jobs:
           New-Item -ItemType Directory -Path $assets | Out-Null
           Copy-Item pdf $assets -Recurse
           Copy-Item profilseite $assets -Recurse
-          Compress-Archive -Path "$stage\*" -DestinationPath "Bewerbungsagent-2027-Windows.zip" -Force
+          Compress-Archive -Path "$stage\*" -DestinationPath "Bewerbungsagent-2027-KI-Stellensuche.zip" -Force
       - uses: actions/upload-artifact@v4
         with:
-          name: Bewerbungsagent-2027-Windows
-          path: Bewerbungsagent-2027-Windows.zip
+          name: Bewerbungsagent-2027-KI-Stellensuche
+          path: Bewerbungsagent-2027-KI-Stellensuche.zip
           if-no-files-found: error

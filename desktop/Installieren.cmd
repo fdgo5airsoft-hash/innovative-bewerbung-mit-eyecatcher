@@ -58,7 +58,7 @@ if not exist "%CSC%" (
   exit /b 1
 )
 if not exist "%SOURCE%Bewerbungsagent.cs" exit /b 1
-"%CSC%" /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 /out:"%BUILD%\Bewerbungsagent.exe" /win32icon:"%SOURCE%Bewerbungsagent.ico" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Xml.dll "%SOURCE%Bewerbungsagent.cs"
+"%CSC%" /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 /out:"%BUILD%\Bewerbungsagent.exe" /win32icon:"%SOURCE%Bewerbungsagent.ico" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Xml.dll /reference:System.Web.Extensions.dll "%SOURCE%Bewerbungsagent.cs"
 exit /b %errorlevel%
 
 :missing
