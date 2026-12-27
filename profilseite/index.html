@@ -3,294 +3,132 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sascha Brune: Bewerbung</title>
-<meta name="claude:search" content="Interaktives Bewerbungsprofil für KI- und Systemeinführung, Customer Success und ERP-Praxis. Besucher wählen ihre Branche und sehen dazu ein passendes A4-Blatt (Beipackzettel, Typenschild oder Angebot), lesen wörtliche Sätze aus Arbeitszeugnissen und filtern Kompetenzen nach Bedarf. Petrolfarbener Kopf, weiße Flächen, rote Akzente. Auch: Online-Lebenslauf, Bewerbungsseite, Kandidatenprofil.">
+<meta name="theme-color" content="#111f20">
+<meta name="description" content="Sascha Brune – zertifizierter KI-Manager, 25+ Jahre Berufspraxis, Customer Success, ERP und Systemeinführung. Entdecken Sie meine Bewerbung für Ihre Branche.">
+<meta property="og:title" content="Sascha Brune · Erfahrung trifft KI">
+<meta property="og:description" content="25+ Jahre Praxis. Zertifizierter KI-Manager. Eine Bewerbung, die zeigt, wie ich arbeite.">
+<title>Sascha Brune · Erfahrung trifft KI</title>
 <link rel="stylesheet" href="fonts.css">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1516);--ink:light-dark(#161a1d,#e9eeee);--soft:light-dark(#4f575d,#a9b4b5);--line:light-dark(#d6dcdd,#2a3436);--teal:#00676b;--teal2:light-dark(#00676b,#5fc4c4);--tint:light-dark(#e8f1f1,#152426);--red:#c8102e;--redt:light-dark(#c8102e,#ff6b7d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-a{color:inherit}
-.w{max-width:1240px;margin:0 auto;padding:0 24px}
-button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-::selection{background:#bfe3e3;color:#161a1d}
-
-.hero{background:var(--teal);color:#fff}
-.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;padding-top:56px;padding-bottom:0;align-items:end}
-.intro{padding-bottom:56px}
-.intro p.role{font:500 18px/1.3 Archivo,sans-serif;margin:0 0 14px;color:#cfe9e8}
-h1{font:800 clamp(44px,6.4vw,76px)/1 Archivo,sans-serif;letter-spacing:-.03em;margin:0 0 22px}
-.claim{font:500 21px/1.4 Archivo,sans-serif;margin:0 0 28px;max-width:30ch}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0 0 32px;padding:0;list-style:none}
-.facts li b{display:block;font:800 30px/1 Archivo,sans-serif}
-.facts li span{font-size:14px;color:#cfe9e8}
-.contact{display:flex;flex-wrap:wrap;gap:12px}
-.contact a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border-radius:999px;background:#fff;color:#0b3f41;text-decoration:none;font-weight:700;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
-.contact a.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgb(255 255 255/.7)}
-.contact a:hover{transform:translateY(-2px)}
-.contact svg{width:18px;height:18px}
-
-.stage{align-self:end}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
-.tabs button{min-height:44px;padding:0 16px;border-radius:999px;border:0;background:rgb(255 255 255/.14);color:#fff;font-weight:600;font-size:15px;transition:background .2s}
-.tabs button[aria-selected=true]{background:#fff;color:#0b3f41}
-.tabs button:hover:not([aria-selected=true]){background:rgb(255 255 255/.24)}
-.paper{position:relative;height:clamp(380px,52vh,560px);overflow:hidden;border-radius:10px 10px 0 0;background:#fff;box-shadow:0 -10px 40px -10px rgb(0 0 0/.35)}
-.paper iframe{position:absolute;top:0;left:0;width:794px;height:1123px;border:0;transform-origin:0 0;background:#fff;transition:opacity .25s}
-.paper::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,rgb(255 255 255/.95));pointer-events:none}
-.open{position:absolute;right:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:#161a1d;color:#fff;text-decoration:none;font-weight:600;font-size:14px}
-.hint{font-size:14px;color:#cfe9e8;margin:0 0 10px}
-
-section{padding:80px 0}
-h2{font:800 clamp(30px,3.6vw,44px)/1.08 Archivo,sans-serif;letter-spacing:-.02em;margin:0 0 12px}
-.sub{color:var(--soft);margin:0 0 40px;max-width:62ch;font-size:17px}
-
-.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
-.q{padding:26px 0;border-top:1.5px solid var(--ink)}
-.q p{font:500 clamp(19px,1.9vw,24px)/1.35 Archivo,sans-serif;margin:0 0 12px}
-.q p::before{content:"„";color:var(--redt)}.q p::after{content:"“";color:var(--redt)}
-.q small{color:var(--soft);font-size:14px}
-.q.big{grid-column:1/-1}
-.q.big p{font-size:clamp(26px,3.2vw,40px);line-height:1.18;letter-spacing:-.015em;max-width:28ch}
-
-.need{background:var(--tint)}
-.why{padding-top:72px}
-.pts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 36px}
-.pt{border-top:3px solid var(--teal2);padding-top:18px}
-.pt h3{font:800 22px/1.2 Archivo,sans-serif;letter-spacing:-.01em;margin:0 0 10px}
-.pt p{margin:0 0 12px;font-size:16px}
-.pt small{display:block;font-size:13.5px;color:var(--soft)}
-.pt.me{border-top-color:var(--redt)}
-@media(max-width:1100px){.pts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.pts{grid-template-columns:1fr;gap:28px}}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
-.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--teal2);background:transparent;font-weight:600;font-size:15px;color:var(--teal2);transition:background .15s,color .15s}
-.chips button[aria-pressed=true]{background:var(--teal2);color:var(--bg)}
-.count{font-weight:700;margin:0 0 16px;color:var(--teal2)}
-.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;list-style:none;margin:0;padding:0}
-.skills li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);transition:opacity .25s}
-.skills li.off{opacity:.28}
-.skills b{font-weight:700}
-.skills span{font-size:14px;color:var(--soft);text-align:right}
-.skills em{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:2px}
-
-.day{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;list-style:none;margin:0;padding:0;counter-reset:d}
-.day li{padding:22px 18px 0 0;border-top:3px solid var(--teal2);position:relative}
-.day li::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--teal2)}
-.day li:last-child::before{background:var(--redt);border-color:var(--redt)}
-.day time{display:block;font:800 22px/1.1 Archivo,sans-serif;margin-bottom:8px}
-.day b{display:block;margin-bottom:4px}
-.day span{font-size:15px;color:var(--soft)}
-.note{font-size:14px;color:var(--soft);margin:28px 0 0}
-
-.cv{list-style:none;margin:0;padding:0}
-.cv li{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
-.cv .y{font-variant-numeric:tabular-nums;color:var(--soft);font-size:15px}
-.cv .bar{height:8px;border-radius:4px;background:var(--line);position:relative;margin-top:8px}
-.cv .bar i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--teal2)}
-.cv b{display:block}
-.cv span{font-size:15px;color:var(--soft)}
-.cv li.k b{color:var(--redt)}
-
-footer{background:var(--teal);color:#fff;padding:64px 0}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;align-items:end}
-footer h2{color:#fff;margin:0 0 10px}
-footer p{margin:0;color:#cfe9e8}
-
-@media(max-width:900px){.hero .w{grid-template-columns:1fr;gap:8px}.intro{padding-bottom:24px}.day{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:32px}.cv li{grid-template-columns:120px minmax(0,1fr)}.cv li>span:last-child{grid-column:2}}
-@media(max-width:620px){.w{padding:0 18px}section{padding:56px 0}.quotes,.skills{grid-template-columns:1fr}.day{grid-template-columns:1fr;row-gap:0}.day li{border-top:0;border-left:3px solid var(--teal2);padding:0 0 24px 22px}.day li::before{top:2px;left:-9px}.cv li{grid-template-columns:1fr;gap:4px}.cv li>span:last-child{grid-column:auto}.skills li{grid-template-columns:1fr;gap:2px}.skills span{text-align:left}.paper{height:420px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
+<link rel="stylesheet" href="profile.css">
+<script src="profile.js" defer></script>
 </head>
 <body>
-<header class="hero">
- <div class="w">
-  <div class="intro">
-   <p class="role">KI- und Systemeinführung · Customer Success · ERP-Praxis</p>
-   <h1>Sascha Brune</h1>
-   <p class="claim">Ich bringe neue Technik dorthin, wo sie gebraucht wird: in den Arbeitsalltag. Mit 25 Jahren Praxis und als zertifizierter KI-Manager.</p>
-   <ul class="facts">
-    <li><b>25+</b><span>Jahre Praxis</span></li>
-    <li><b>Key User</b><span>bei Systemeinführungen</span></li>
-    <li><b>DEKRA</b><span>zertifizierter KI-Manager</span></li>
-   </ul>
-   <div class="contact">
-    <a href="tel:+4915158138513"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+49 151 581 38513</a>
-    <a class="o" href="mailto:sascha.brune@icloud.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>sascha.brune@icloud.com</a>
-   </div>
-  </div>
-  <div class="stage">
-   <p class="hint">Für jede Branche ein eigenes Blatt. Wählen Sie Ihre:</p>
-   <div class="tabs" role="tablist" id="tabs"></div>
-   <div class="paper" id="paper">
-    <iframe id="doc" title="Bewerbungsblatt" src="beipackzettel.html"></iframe>
-    <a class="open" id="open" href="beipackzettel.html" target="_blank" rel="noopener">Blatt in voller Größe</a>
-   </div>
-  </div>
- </div>
-</header>
+<a class="skip" href="#profil">Zum Inhalt springen</a>
+<div class="masthead">
+  <header class="topbar wrap">
+    <a class="brand" href="#" aria-label="Sascha Brune – Start">
+      <span class="monogram" aria-hidden="true">SB<span>.</span></span>
+      <span><strong>Sascha Brune</strong><small>KI · Systeme · Kunden</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#profil">Profil</a><a href="#kompetenzen">Kompetenzen</a><a href="#werdegang">Werdegang</a>
+    </nav>
+    <a class="button button-outline" href="#kontakt">Kontakt <span aria-hidden="true">↗</span></a>
+  </header>
 
-<main>
- <section class="why">
-  <div class="w">
-   <h2>Warum ich Ihr Team bereichere</h2>
-   <p class="sub">Keine Schlagworte, sondern was ich getan habe. Jeder Punkt ist durch Lebenslauf oder Arbeitszeugnis belegt.</p>
-   <div class="pts" id="pts"></div>
-  </div>
- </section>
+  <div class="hero wrap">
+    <div class="intro">
+      <p class="eyebrow"><span class="status-dot"></span> Offen für neue berufliche Chancen</p>
+      <h1>Erfahrung trifft <span>KI.</span><br>Technik trifft<br class="desktop-break"> Mensch.</h1>
+      <p class="hero-copy">Ich bin <strong>Sascha Brune.</strong> Ich bringe neue Technik dorthin, wo sie gebraucht wird: in den Arbeitsalltag. Mit über 25 Jahren Berufspraxis und als zertifizierter KI-Manager.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#bewerbung">Bewerbung entdecken <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="mailto:sascha.brune@icloud.com">Gespräch vereinbaren <span aria-hidden="true">↗</span></a>
+      </div>
+      <dl class="facts">
+        <div><dt>25+</dt><dd>Jahre Berufspraxis</dd></div>
+        <div><dt>DEKRA</dt><dd>Zertifizierter KI-Manager</dd></div>
+        <div><dt>Key User</dt><dd>Systemeinführung</dd></div>
+      </dl>
+    </div>
 
- <section>
-  <div class="w">
-   <h2>Was andere über meine Arbeit sagen</h2>
-   <p class="sub">Wörtlich aus meinen Arbeitszeugnissen. Die vollständigen Zeugnisse liegen der Bewerbung bei.</p>
-   <div class="quotes" id="quotes"></div>
+    <div class="stage" id="bewerbung">
+      <div class="stage-head">
+        <div><p class="stage-label">Meine Bewerbung</p><h2>Wählen Sie Ihre Branche.</h2></div>
+        <span class="stage-format">3 Formate</span>
+      </div>
+      <div class="tabs" role="group" aria-label="Branche auswählen" id="tabs">
+        <button type="button" data-id="beipackzettel" aria-pressed="true">Pharma</button>
+        <button type="button" data-id="typenschild" aria-pressed="false">Industrie</button>
+        <button type="button" data-id="angebot" aria-pressed="false">Software &amp; IT</button>
+      </div>
+      <div class="paper" id="paper">
+        <div class="paper-back"></div>
+        <div class="paper-frame" id="paper-frame">
+          <iframe id="doc" title="Vorschau: Beipackzettel" src="beipackzettel.html" tabindex="-1" aria-hidden="true"></iframe>
+        </div>
+      </div>
+      <div class="doc-meta" aria-live="polite">
+        <div><strong id="doc-title">Der Beipackzettel</strong><span id="doc-desc">Für Pharma &amp; Gesundheit</span></div>
+        <span class="doc-number" id="doc-number">01 / 03</span>
+      </div>
+      <div class="document-actions">
+        <a class="button doc-open" id="open" href="beipackzettel.html" target="_blank" rel="noopener">Ansehen <span aria-hidden="true">↗</span></a>
+        <a class="button doc-download" id="download" href="../pdf/Beipackzettel_Sascha_Brune.pdf" download>PDF <span aria-hidden="true">↓</span></a>
+      </div>
+      <noscript><p class="noscript"><a href="typenschild.html">Typenschild</a> · <a href="angebot.html">Angebot</a></p></noscript>
+    </div>
   </div>
- </section>
+</div>
 
- <section class="need">
-  <div class="w">
-   <h2>Was suchen Sie?</h2>
-   <p class="sub">Wählen Sie aus, was Ihre Stelle verlangt. Die passenden Erfahrungen bleiben hervorgehoben.</p>
-   <div class="chips" id="chips"></div>
-   <p class="count" id="count" aria-live="polite"></p>
-   <ul class="skills" id="skills"></ul>
-  </div>
- </section>
+<main id="profil" class="main">
+  <section class="section wrap">
+    <div class="section-heading">
+      <div><p class="kicker">Mein Beitrag</p><h2>Was ich in Ihr<br>Team einbringe.</h2></div>
+      <p>Ich verbinde kaufmännische Praxis mit digitalem Denken. Nicht nur in der Theorie, sondern dort, wo Menschen täglich mit Systemen und Kunden arbeiten.</p>
+    </div>
+    <div class="pts" id="pts"></div>
+    <noscript><p>Mehr als 25 Jahre Erfahrung in Kundenbetreuung, ERP, CRM und Prozessmanagement. Zertifizierter KI-Manager (DEKRA).</p></noscript>
+  </section>
 
- <section>
-  <div class="w">
-   <h2>So bringe ich ein neues System in den Alltag</h2>
-   <p class="sub">Ob KI-Werkzeug, ERP oder CRM: mein Vorgehen, so wie ich es als Key User bei der CRM-Einführung gelernt habe.</p>
-   <ol class="day" id="day"></ol>
-  </div>
- </section>
+  <section class="evidence section">
+    <div class="wrap">
+      <div class="section-heading">
+        <div><p class="kicker">Arbeitszeugnisse</p><h2>Das sagen andere<br>über meine Arbeit.</h2></div>
+        <p>Wörtliche Auszüge aus meinen Arbeitszeugnissen. Die vollständigen Zeugnisse liegen der Bewerbung bei.</p>
+      </div>
+      <div class="quotes" id="quotes"></div>
+    </div>
+  </section>
 
- <section class="need">
-  <div class="w">
-   <h2>Werdegang</h2>
-   <p class="sub">Von der Ausbildung im Groß- und Außenhandel bis zur Zertifizierung als KI-Manager.</p>
-   <ol class="cv" id="cv"></ol>
-  </div>
- </section>
+  <section class="section wrap" id="kompetenzen">
+    <div class="section-heading">
+      <div><p class="kicker">Kompetenzprofil</p><h2>Was braucht<br>Ihr Team?</h2></div>
+      <p>Wählen Sie Schwerpunkte Ihrer offenen Stelle. Ich zeige Ihnen, welche Erfahrungen dazu passen.</p>
+    </div>
+    <div class="filter-panel">
+      <div class="chips" id="chips" role="group" aria-label="Kompetenzen filtern"></div>
+      <div class="filter-meta"><p class="count" id="count" aria-live="polite"></p><button id="reset" class="reset" type="button" hidden>Auswahl zurücksetzen ×</button></div>
+      <ul class="skills" id="skills"></ul>
+    </div>
+  </section>
+
+  <section class="approach section">
+    <div class="wrap">
+      <div class="section-heading"><div><p class="kicker">Meine Arbeitsweise</p><h2>Vom neuen System<br>zum echten Nutzen.</h2></div>
+        <p>Ob KI-Werkzeug, ERP oder CRM: Mein Vorgehen basiert auf meiner praktischen Erfahrung als Key User bei einer CRM-Einführung.</p></div>
+      <ol class="day" id="day"></ol>
+    </div>
+  </section>
+
+  <section class="section wrap" id="werdegang">
+    <div class="section-heading"><div><p class="kicker">Werdegang</p><h2>Erfahrung, die<br>weitergeht.</h2></div><p>Von der Ausbildung im Groß- und Außenhandel bis zur Zertifizierung als KI-Manager.</p></div>
+    <ol class="cv" id="cv"></ol>
+  </section>
 </main>
 
-<footer>
- <div class="w">
-  <div>
-   <h2>Lassen Sie uns sprechen.</h2>
-   <p>Telefon +49 151 581 38513 · sascha.brune@icloud.com · Halle (Westf.)</p>
+<footer class="footer" id="kontakt">
+  <div class="wrap">
+    <div class="footer-main">
+      <div><p class="eyebrow"><span class="status-dot"></span> Halle (Westf.)</p><h2>Lassen Sie uns<br><span>sprechen.</span></h2><p>Ich freue mich darauf, Ihr Team und Ihre Herausforderungen kennenzulernen.</p></div>
+      <div class="contact-panel">
+        <a class="button button-primary" href="mailto:sascha.brune@icloud.com">E-Mail schreiben <span aria-hidden="true">↗</span></a>
+        <a class="contact-detail" href="mailto:sascha.brune@icloud.com">sascha.brune@icloud.com</a>
+        <a class="contact-detail" href="tel:+4915158138513">+49 151 581 38513 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© Sascha Brune</span><a href="#">Nach oben ↑</a></div>
   </div>
-  <div class="contact">
-   <a href="tel:+4915158138513">Anrufen</a>
-   <a class="o" href="mailto:sascha.brune@icloud.com">E-Mail schreiben</a>
-  </div>
- </div>
 </footer>
-
-<script>
-{
-const docs=[
- {id:'beipackzettel',label:'Pharma & Gesundheit',file:'beipackzettel.html'},
- {id:'typenschild',label:'Industrie & Mittelstand',file:'typenschild.html'},
- {id:'angebot',label:'Software & IT',file:'angebot.html'}
-];
-const pts=[
- {h:'Ich nehme Kollegen mit, wenn sich etwas ändert.',p:'Bei der Einführung einer neuen CRM-Software war ich Key User von Projektbeginn an und habe danach den Pharma-Außendienst geschult. Bei der neuen Telefonanlage und der Einführung von Prozessmanagement war ich ebenfalls vorn dabei.',s:'Lebenslauf, Homöopathisches Laboratorium A. Pflüger'},
- {h:'Ich übersetze zwischen Alltag und Technik.',p:'25 Jahre lang war ich selbst der Anwender: Dynamics NAV, Business Central, Sage, CRM. Ich weiß, wo Kollegen hängen bleiben, und als KI-Manager auch, wie man es löst.',s:'Lebenslauf, DEKRA-Zertifikat 11/2026'},
- {h:'Ich baue auf, statt nur zu übernehmen.',p:'Bei Orthim habe ich den Versandbereich von Grund auf aufgebaut: Regalsysteme und Lagerstrukturen geplant, Abläufe eingerichtet und rund zehn Mitarbeitende geführt.',s:'Lebenslauf, Orthim GmbH & Co. KG'},
- {h:'Ich bringe Ideen ein, nicht nur Arbeitszeit.',p:'„Bei wechselnden Anforderungen brachte er eigene Ideen konstruktiv ein und trug aktiv zur Umsetzung betrieblicher Abläufe bei.“',s:'Arbeitszeugnis JR Industries GmbH, 2026'},
- {h:'Ich bleibe ruhig, wenn es eng wird.',p:'„Er agierte immer ruhig, überlegt, zielorientiert und in hohem Maße präzise.“ Und: „Auch unter starker Belastung behielt er die Übersicht.“',s:'Arbeitszeugnisse van der Ven Dental 2024, A. Pflüger 2017'},
- {h:'Ich stelle das Team vor mich.',p:'Zwei Arbeitgeber schreiben unabhängig voneinander, dass ich, wenn nötig, persönliche Interessen zurückgestellt habe. Ein dritter nennt meine „immense Einsatzfreude“.',s:'Arbeitszeugnisse van der Ven Dental 2024, A. Pflüger 2017'},
- {h:'Ich lerne, bevor es jemand verlangt.',p:'Nach über 25 Berufsjahren habe ich mich neun Monate lang zum KI-Manager weitergebildet und die DEKRA-Prüfung bestanden. Neue Branchen lerne ich schnell: Arzneimittel, Dental, Designmöbel, Baustoffe, Nutzfahrzeugteile.',s:'Lebenslauf; Arbeitszeugnis JR Industries 2026'},
- {h:'Diese Bewerbung ist selbst ein Beleg.',p:'Die Blätter, diese Seite und meine Stellensuche habe ich mit KI-Werkzeugen selbst gebaut. Genau so würde ich KI auch in Ihrem Team einsetzen: praktisch, geprüft und so, dass Kollegen etwas davon haben.',s:'Sehen Sie selbst: Wählen Sie oben Ihre Branche.',me:1}
-];
-const quotes=[
- {t:'Er agierte immer ruhig, überlegt, zielorientiert und in hohem Maße präzise.',s:'van der Ven Dental GmbH & Co. KG, 2024',big:1},
- {t:'Er wurde wegen seines freundlichen und ausgeglichenen Wesens allseits sehr geschätzt.',s:'van der Ven Dental GmbH & Co. KG, 2024'},
- {t:'Aufgrund seiner raschen Auffassungsgabe arbeitete er sich schnell in neue Themengebiete ein und überblickte auch komplexere Zusammenhänge sicher.',s:'JR Industries GmbH, 2026'},
- {t:'Er zeigte ein hohes Maß an Eigeninitiative und zeichnete sich durch eine lösungsorientierte und praxisnahe Arbeitsweise aus.',s:'JR Industries GmbH, 2026'},
- {t:'Er arbeitete ausgesprochen kooperativ mit anderen zusammen und war stets zuverlässig.',s:'Flötotto Einrichtungssysteme GmbH, 2022'},
- {t:'Für alle auftretenden Probleme fand er ausnahmslos gute Lösungen.',s:'van der Ven Dental GmbH & Co. KG, 2024'},
- {t:'Sein Verhalten gegenüber Vorgesetzten, Kollegen sowie Kunden und Geschäftspartnern war jederzeit freundlich, verbindlich und professionell.',s:'JR Industries GmbH, 2026'}
-];
-const tags=[['einf','Systemeinführung & Schulung'],['ki','KI'],['erp','ERP & CRM'],['kunde','Kunden & Service'],['proz','Prozesse & Projekte'],['intl','International']];
-const skills=[
- {t:'Key User bei Systemeinführungen',d:'neue CRM-Software von Projektbeginn an, Telefonanlage',k:['einf','erp'],e:'A. Pflüger'},
- {t:'Schulung von Kollegen',d:'Pharma-Außendienst nach der CRM-Einführung geschult und unterstützt',k:['einf'],e:'A. Pflüger'},
- {t:'Zertifizierter KI-Manager',d:'KI-Modelle im Unternehmen, Datenmanagement, Datenschutz und Compliance, KI-Projektmanagement',k:['ki','einf'],e:'DEKRA, 11/2026'},
- {t:'KI-Werkzeuge im Arbeitsalltag',d:'ChatGPT, Claude und Gemini seit über einem Jahr; diese Bewerbung',k:['ki'],e:'Praxis'},
- {t:'Microsoft Dynamics NAV / Business Central',d:'praktische Erfahrung aus Anwendersicht',k:['erp'],e:'ERP'},
- {t:'Sage Office Line',d:'Kunden- und Lieferantenstammdaten, kaufmännische und Produktionsunterlagen',k:['erp'],e:'JR Industries'},
- {t:'CRM-Systeme',d:'Einführung, Pflege und Auswertungen',k:['erp','kunde'],e:'A. Pflüger'},
- {t:'Kunden von der Anfrage bis zur Rechnung',d:'Apotheken, Praxen, Labore, Industrie-, Handels- und Großkunden',k:['kunde'],e:'alle Stationen'},
- {t:'Prozessmanagement eingeführt',d:'Mitarbeit bei der Einführung im Unternehmen',k:['proz','einf'],e:'A. Pflüger'},
- {t:'Versandbereich von Grund auf aufgebaut',d:'Lagerstrukturen geplant, rund zehn Mitarbeitende geführt',k:['proz'],e:'Orthim'},
- {t:'Projekte bis 250.000 €',d:'Kunden- und Vertriebsprojekte im Bildungs- und Objektbereich',k:['proz','kunde'],e:'Flötotto'},
- {t:'Einsatzplanung für sechs Servicetechniker',d:'operative Koordination, Abstimmung mit Industriepartnern',k:['proz','kunde'],e:'van der Ven Dental'},
- {t:'Internationale Kunden und Partner',d:'Englisch verhandlungssicher, Zoll und Export',k:['intl','kunde'],e:'JR Industries, Flötotto'}
-];
-const day=[
- ['Zuhören','Mit den Leuten sprechen, die täglich damit arbeiten: Wo hakt es wirklich?'],
- ['Auswählen','Ein Werkzeug, ein klarer Anwendungsfall. Kein Großprojekt zum Start.'],
- ['Ausprobieren','Im echten Ablauf, mit echten Vorgängen, Datenschutz geprüft.'],
- ['Schulen','Kurz, praxisnah, am Arbeitsplatz. So, wie ich es beim Außendienst gemacht habe.'],
- ['Begleiten','Fragen im Alltag auffangen. Ich bleibe Ansprechpartner.'],
- ['Verbessern','Was spart Zeit, was nicht? Nachjustieren und den nächsten Fall angehen.']
-];
-const cv=[
- ['03/2026 – 11/2026','Weiterbildung zum KI-Manager','WBS Training, Zertifikat der DEKRA Certification GmbH',2026.17,2026.9,1],
- ['01/2025 – 02/2026','Kaufmännischer Mitarbeiter','JR Industries GmbH, Zulieferer der Nutzfahrzeugindustrie',2025,2026.17],
- ['10/2022 – 09/2024','Serviceberater','van der Ven Dental GmbH & Co. KG',2022.8,2024.75],
- ['09/2021 – 10/2022','Vertriebsinnendienst Objekt & Handel','Flötotto Einrichtungssysteme GmbH',2021.7,2022.8],
- ['07/2017 – 08/2021','Vertrieb / Disposition Mineralik','Zimmermann-Gruppe',2017.5,2021.6],
- ['08/2006 – 06/2017','Verkauf / Kundenservice','Homöopathisches Laboratorium A. Pflüger',2006.6,2017.5],
- ['2001 – 2006','Lagerleitung / Versandorganisation','Orthim GmbH & Co. KG',2001,2006.5],
- ['07/1998 – 07/2001','Kaufmännischer Angestellter','A. Pflüger GmbH & Co. KG',1998.5,2001.5],
- ['1993 – 1997','Ausbildung Groß- und Außenhandel','Dachdecker-Einkauf eG, Lage',1993.7,1997.2]
-];
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-// Blatt je Branche
-const frame=$('doc'),paper=$('paper'),open=$('open');
-function fit(){frame.style.transform='scale('+paper.clientWidth/794+')'}
-const ro=new ResizeObserver(fit);ro.observe(paper);
-function pick(id){
- const d=docs.find(x=>x.id===id)||docs[0];
- $('tabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===d.id));
- if(!frame.src.endsWith(d.file)){frame.style.opacity=0;frame.src=d.file}
- open.href=d.file;
- if(location.hash.slice(1)!==d.id)history.replaceState(null,'','#'+d.id);
-}
-frame.addEventListener('load',()=>{frame.style.opacity=1});
-$('tabs').innerHTML=docs.map(d=>`<button role="tab" data-id="${d.id}" aria-selected="false">${esc(d.label)}</button>`).join('');
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.id)});
-$('tabs').addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const i=docs.findIndex(d=>open.href.endsWith(d.file));const n=(i+(e.key==='ArrowRight'?1:docs.length-1))%docs.length;pick(docs[n].id);$('tabs').children[n].focus()});
-addEventListener('hashchange',()=>pick(location.hash.slice(1)));
-pick(location.hash.slice(1));
-
-$('pts').innerHTML=pts.map(x=>`<article class="pt${x.me?' me':''}"><h3>${esc(x.h)}</h3><p>${esc(x.p)}</p><small>${esc(x.s)}</small></article>`).join('');
-$('quotes').innerHTML=quotes.map(q=>`<figure class="q${q.big?' big':''}" style="margin:0"><p>${esc(q.t)}</p><small>Arbeitszeugnis ${esc(q.s)}</small></figure>`).join('');
-
-// Kompetenzfilter
-const on=new Set();
-$('chips').innerHTML=tags.map(([k,l])=>`<button data-k="${k}" aria-pressed="false">${esc(l)}</button>`).join('');
-$('skills').innerHTML=skills.map((s,i)=>`<li data-i="${i}"><div><b>${esc(s.t)}</b><em>${esc(s.d)}</em></div><span>${esc(s.e)}</span></li>`).join('');
-function filt(){
- let n=0;
- $('skills').querySelectorAll('li').forEach(li=>{const hit=!on.size||skills[li.dataset.i].k.some(k=>on.has(k));li.classList.toggle('off',!hit);if(hit)n++});
- $('count').textContent=on.size?`${n} von ${skills.length} Erfahrungen passen zu Ihrer Auswahl`:`Alle ${skills.length} Erfahrungen`;
-}
-$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',on.has(k));filt()});
-filt();
-
-$('day').innerHTML=day.map(([t,s])=>`<li><time>${esc(t)}</time><span>${esc(s)}</span></li>`).join('');
-
-const a=1993.5,z=2027;
-$('cv').innerHTML=cv.map(([y,t,o,f,u,k])=>`<li class="${k?'k':''}"><div class="y">${esc(y)}<div class="bar"><i style="left:${(f-a)/(z-a)*100}%;width:${Math.max(1.5,(u-f)/(z-a)*100)}%"></i></div></div><b>${esc(t)}</b><span>${esc(o)}</span></li>`).join('');
-}
-</script>
 </body>
 </html>

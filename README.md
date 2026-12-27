@@ -7,12 +7,20 @@ Ausrichtung: KI- und Systemeinführung, Customer Success, ERP-Praxis.
 
 | Ordner | Was |
 |---|---|
-| `profilseite/` | Interaktive Profilseite (`index.html`) mit Branchenwahl, „Warum ich Ihr Team bereichere“, Zeugniszitaten, Kompetenzfilter und Werdegang, dazu die drei Eyecatcher-Blätter als HTML. `fonts.css` enthält die Schrift Archivo (SIL Open Font License) eingebettet. |
+| `profilseite/` | Responsive Bewerbungsseite (`index.html`, `profile.css`, `profile.js`) mit Branchenwahl, Dokumentvorschau und PDF-Download, belegten Stärken, Zeugniszitaten, Kompetenzfilter und Werdegang, dazu die drei unveränderten Eyecatcher-Blätter als HTML. `fonts.css` enthält die Schrift Archivo (SIL Open Font License) eingebettet. |
 | `pdf/` | Die drei Blätter als druckfertige A4-PDFs: Beipackzettel (Pharma & Gesundheit), Typenschild (Industrie & Mittelstand), Angebot (Software & IT). |
 | `scripts/render-pdfs.js` | Erzeugt die PDFs neu aus den HTML-Blättern. |
 
-Die Profilseite läuft online als Claude-Artifact: https://claude.ai/artifact/5JuifVrcQS1iy4EAP1AkPx
-Die QR-Codes auf den Blättern führen dorthin.
+Die bisherigen PDFs und QR-Codes bleiben unverändert. Die ältere Profilseite ist als Claude-Artifact verlinkt: https://claude.ai/artifact/5JuifVrcQS1iy4EAP1AkPx
+Die QR-Codes auf den Blättern führen weiterhin dorthin.
+
+## Neue Profilseite öffnen
+
+Lokal: das Repository herunterladen und `profilseite/index.html` im Browser öffnen. Eine Installation ist nicht nötig.
+
+Für GitHub Pages: unter Settings → Pages die Quelle „Deploy from a branch“, Branch `main`, Ordner `/ (root)` auswählen. Die Startseite im Repository-Wurzelverzeichnis leitet dann auf die Profilseite weiter. Die bisherigen QR-Codes müssen bei Bedarf separat aktualisiert werden.
+
+Die neue Seite verwendet ausschließlich lokale Dateien und keine externen Tracking- oder Schrift-Dienste.
 
 ## PDFs neu erzeugen
 
